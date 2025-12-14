@@ -1,0 +1,34 @@
+{
+  "name": "yassirchakiri/recherche-entreprises-bundle",
+  "description": "Bundle Symfony pour l'API Recherche d'entreprises du gouvernement français",
+  "type": "symfony-bundle",
+  "license": "MIT",
+  "keywords": ["symfony", "bundle", "entreprise", "sirene", "siren", "api"],
+  "authors": [
+    {
+      "name": "Yassir Chakiri",
+      "email": "yassir.chakiri12@gmail.com"
+    }
+  ],
+  "require": {
+    "symfony/http-kernel": "^8.0",
+    "symfony/dependency-injection": "^8.0",
+    "symfony/config": "^8.0",
+    "symfony/http-client": "^8.0",
+    "symfony/console": "^8.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0",
+    "symfony/phpunit-bridge": "^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "YassirChakiri\\RechercheEntreprisesBundle\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "YassirChakiri\\RechercheEntreprisesBundle\\Tests\\": "tests/"
+    }
+  }
+}
